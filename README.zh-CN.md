@@ -74,6 +74,7 @@
 | [slr-prisma](https://github.com/keemanxp/slr-prisma) | PRISMA 2020 系统综述工作流与文档；不执行 meta-analysis。 | `X` | Claude 优先；可手动迁移 | MIT; PRISMA assets CC BY 4.0 |
 | [paper-reading-skill](https://github.com/s-cyancat/paper-reading-skill) | 检索并初筛论文、提取 PDF 插图，生成可归档到 Obsidian 的阅读笔记。 | `X`, `CS/AI` | Codex / Claude Code / Cursor / Gemini CLI | MIT |
 | [codex-research](https://github.com/LIU-31415/codex-research) | 筛选文献，记录每份来源的查阅深度，并将稿件论断追溯到原论文中的证据。 | `X`, `CS/AI` | Codex | MIT |
+| [Firecrawl skills](https://github.com/firecrawl/skills) | 用于实时网页检索、抓取和爬取的 Agent skills，并提供论文索引以及来自 Firecrawl Alexandria 的结构化研究数据。 | `X` | Claude Code / Codex / Cursor | ISC |
 
 ## 研究设计、实验与科学计算
 
