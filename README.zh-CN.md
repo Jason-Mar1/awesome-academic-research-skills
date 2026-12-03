@@ -6,9 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**核验快照：2026-09-02。** 本仓库是发现索引，不是背书或基准测试。项目说明、宿主标签和许可证均为面向上游的简要元数据；安装或复用前，请阅读链接仓库及其最新条款。
-
-> **本版已扩充。** 本版新增 26 个已核验条目（11 个来自社区推荐，15 个为独立 GitHub 发现）。因热度指标会漂移且无法证明质量，故不纳入本索引。
+**目录链接已于 2026-12-03 核验。** 本仓库是发现索引，不是背书或基准测试。项目说明、宿主标签和许可证均为面向上游的简要元数据；安装或复用前，请阅读链接仓库及其最新条款。
 
 ## 如何使用本列表
 
@@ -40,7 +38,6 @@
 | 可复现的“研究到论文”检查点 | [AI4S Skills](https://github.com/ai4s-research/ai4s-skills) | 对研究、实验、写作和诚信有明确工作流约束。 |
 | 带质检步骤的投稿图 | [Academic Figure Skill](https://github.com/TingxiYu/academic-figure-skill) | 将图表规划、多面板制作和质量检查放入一个聚焦 skill。 |
 | 可追溯来源的引文工作 | [grounded-citations](https://github.com/NousResearch/hermes-agent/blob/main/skills/research/grounded-citations/SKILL.md) | 聚焦于让论断与可检查的来源保持关联。 |
-| 生命科学研究辅助 | [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) | 覆盖生信、临床、可视化和科研交付格式。 |
 | 中文优先的科研工作流 | [Tashan Research Skills](https://github.com/TashanGKD/tashan-research-skills) | 提供中文科研写作、统计、可视化和演示文稿流程。 |
 | CS/AI 的 CCF-A 科研全生命周期 | [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) | 17 个 skills 覆盖选题、文献、实验、写作、审稿、rebuttal 和投稿。 |
 | 面向会议的 rebuttal 工作 | [Rebuttal-Skill](https://github.com/TobiasLee/Rebuttal-Skill/blob/main/SKILL.md) | 用于审稿意见分流、实验优先级和回复质检；未检测到许可证，且仍须审查保密要求。 |
@@ -63,6 +60,7 @@
 | [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) | 面向 AI/CS 研究的 17 个 CCF-A 全生命周期 skills。 | `CS/AI` | Codex / Claude / Cursor / Gemini | MIT |
 | [open-scholar-skill](https://github.com/joshzyj/open-scholar-skill) | 社会科学全生命周期，涵盖因果与定性分析、伦理与监测。 | `SS/E`, `H/L` | Claude 优先；需手动加载到 Codex | Custom academic/educational non-commercial license† |
 | [research-paper-lifecycle-skills](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills) | 从文献到投稿、rebuttal 和 camera-ready；网络服务可能需要 `CONTACT_EMAIL`。 | `X` | Codex / Claude / Cursor / Gemini / Agent Skills 宿主 | Apache-2.0 |
+| [UCL ERL Research Skills](https://github.com/UCL-ERL/skills) | 面向机器人与 AI 研究的草案版技能，覆盖文献检索、实验溯源、引文审计与投稿检查。 | `CS/AI`, `EP` | Codex / 兼容 SKILL.md 的宿主（手动配置） | MIT |
 
 ## 文献、阅读与证据
 
@@ -74,6 +72,8 @@
 | [Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills/blob/master/skills/research-codex-en/research/SKILL.md) | 从大纲到调查再到报告；可能需要配置网页研究或 Exa。 | `X` | Codex / Claude / OpenCode | MIT |
 | [zotero-skills](https://github.com/WenyuChiou/zotero-skills/blob/master/skills/zotero-skills/SKILL.md) | 读写 Zotero 文献库；API 凭据和批量操作需要谨慎审查。 | `X` | Codex / Claude / Gemini / Cursor | MIT |
 | [slr-prisma](https://github.com/keemanxp/slr-prisma) | PRISMA 2020 系统综述工作流与文档；不执行 meta-analysis。 | `X` | Claude 优先；可手动迁移 | MIT; PRISMA assets CC BY 4.0 |
+| [paper-reading-skill](https://github.com/s-cyancat/paper-reading-skill) | 检索并初筛论文、提取 PDF 插图，生成可归档到 Obsidian 的阅读笔记。 | `X`, `CS/AI` | Codex / Claude Code / Cursor / Gemini CLI | MIT |
+| [codex-research](https://github.com/LIU-31415/codex-research) | 筛选文献，记录每份来源的查阅深度，并将稿件论断追溯到原论文中的证据。 | `X`, `CS/AI` | Codex | MIT |
 
 ## 研究设计、实验与科学计算
 
@@ -86,7 +86,7 @@
 | [science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 面向科学研究的 Agent 能力与可复用工作流。 | `LS/M`, `C/M`, `EP` | 科研 Agent 宿主（见上游） | MIT |
 | [scientific-problem-selection](https://github.com/anthropics/life-sciences/tree/main/scientific-problem-selection) | 帮助界定并选择可执行的生命科学研究问题。 | `LS/M`, `C/M` | Anthropic Agent Skills | 上游条款；无仓库 SPDX† |
 | [Google DeepMind science-skills](https://github.com/google-deepmind/science-skills) | 数据库、基因组学、结构生物学、化学信息学与文献工作流。 | `LS/M`, `C/M`, `EP` | Agent Skills 宿主 / Antigravity | Mixed terms†（代码 Apache-2.0；非代码 CC BY 4.0；按 skill/数据另定条款） |
-| [phd-skills](https://github.com/fcakyon/phd-skills/blob/main/plugin/skills/reproduce/SKILL.md) | ML 复现、实验启动/调试/比较和论文代码审计；可启动长时或远程任务。 | `CS/AI` | Claude Code 插件 | MIT |
+| [Lab Rat](https://github.com/fcakyon/labrat) | 复现机器学习论文、设计消融实验，并在相同训练阶段比较结果。实验启动流程可发起远程或长时任务。 | `CS/AI` | Codex / Claude / Cursor / Antigravity | MIT |
 | [materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) | 计算材料：数值稳定性、DOE、HPC、V&V 和 FAIR 实践。 | `C/M`, `EP` | Codex / Claude / Cursor / Copilot | Apache-2.0 |
 | [EconAgentSkills](https://github.com/JonasWeinert/EconAgentSkills) | DiD、IV、RDD、R/Stata/Python、表格与可视化的经济学/计量经济学工作流。 | `SS/E` | Codex / Claude / Cursor / Gemini | CC0-1.0 |
 | [Deep-Matter-Chem-Skills](https://github.com/SFETNI/Deep-Matter-Chem-Skills) | 面向 DFT、MD、MLIP、CALPHAD 和 LCA 的草案/研究工作流；未经过独立专家验证。 | `C/M`, `EP` | Codex / Claude / 手动加载 | MIT |
@@ -103,7 +103,6 @@
 | [writing-skills](https://github.com/msimchowitz/writing-skills) | 为清晰、严谨文本提供结构化起草与修改支持。 | `X`, `H/L` | 兼容 SKILL.md 的宿主 | MIT |
 | [Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills/blob/main/skills/core/paper-workflow/SKILL.md) | Nature/期刊优先的起草、论断—图表对齐、审计、投稿与回复。 | `X` | Codex / Claude | Mixed terms†（自身 MIT；引入内容 Apache-2.0） |
 | [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills/blob/main/academic-writing-skills/paper-audit/SKILL.md) | 论文/学位论文审计，覆盖 LaTeX、Typst 和参考文献。 | `X` | Codex / Claude | Academic-use-only, non-commercial† |
-| [paper-writing-skill](https://github.com/SNL-UCSB/paper-writing-skill/blob/main/SKILL.md) | 面向系统、网络与 ML 的头脑风暴、架构、起草与压缩；应调整实验室特定文风。 | `CS/AI`, `EP` | Claude Code | MIT |
 | [academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills/blob/main/skills/academic-writing-skills/SKILL.md) | 证据驱动的定位、大纲、起草、修改和核验。 | `X` | Codex / Claude / OpenCode / Hermes | MIT |
 | [manuscript-writing](https://github.com/YSLAB-ai/manuscript-writing/blob/main/SKILL.md) | 带证据边界的轻量稿件修改/评审；未见明确测试/评测信号。 | `X` | Codex / Claude / OpenClaw / 通用宿主 | MIT |
 
@@ -114,8 +113,8 @@
 | [academic-figure-skill](https://github.com/TingxiYu/academic-figure-skill/blob/main/SKILL.md) | 规划并质检投稿图、多面板图与统计图。 | `X`, `LS/M` | Codex / Claude / Cursor / Copilot | Apache-2.0 |
 | [research-grade-skills](https://github.com/Yuuqq/research-grade-skills/tree/main/scientific-skills/scientific-visualization) | 可审计的科研可视化，并包含文献、海报和幻灯片支持。 | `X`, `CS/AI`, `EP` | Codex / Claude / Cursor | MIT |
 | [tashan-research-skills](https://github.com/TashanGKD/tashan-research-skills/tree/main/skills/statistical-analysis) | 中文科研统计、画图、演示文稿和论文检查。 | `X`, `SS/E`, `CS/AI` | Codex（Windows）/ Claude / Cursor | MIT |
-| [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills/tree/main/skills/data-visualization/scientific-visualization) | 生命科学可视化、生信、临床统计与科研素材。 | `LS/M`, `C/M` | Codex / Claude / Cursor / Windsurf | CC BY 4.0 |
 | [scifig-ai-scientific-figure-skill](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/tree/main/skills/scifig-scientific-figure) | 概念图、图文摘要、技术路线和研究路线图。 | `X`, `EP`, `LS/M` | Codex / Claude / OpenClaw / Hermes | MIT |
+| [Chem Slides](https://github.com/tagirshin/chem-slides) | 使用本地 Node.js，将分子结构和图机器学习示意图渲染成适合论文或演示的可编辑 SVG。 | `C/M`, `CS/AI` | Codex / Claude Code | Mixed terms†（代码 MIT，改编样例 CC BY-SA 4.0） |
 
 ## 审稿、回复与科研诚信
 
@@ -126,6 +125,7 @@
 | [Rebuttal-Skill](https://github.com/TobiasLee/Rebuttal-Skill/blob/main/SKILL.md) | 面向 NeurIPS、ICML、ACL 和 CVPR 的审稿意见分流、实验优先级和回复质检；遵守 venue 政策、人工控制与保密要求。 | `CS/AI` | Claude / OpenCode / Gemini | Not detected† |
 | [research-skills](https://github.com/neuromechanist/research-skills/blob/main/plugins/manuscript/skills/paper-review/SKILL.md) | 新鲜上下文论文评审，以及引文、格式和图表质检；完整评审面板需要 Agent 模板。 | `X` | Codex / Claude / Copilot | BSD-3-Clause |
 | [nature-reviewer-skills](https://github.com/GeoGeekLab/nature-reviewer-skills) | 地球/环境、化学、工程和材料的领域评审，并含测试/基准。 | `Geo/Env`, `C/M`, `EP` | 手动加载 SKILL.md / Codex | MIT |
+| [research-rigor-skill](https://github.com/bsq415/research-rigor-skill) | 将 LaTeX 稿件中的数值追溯到本地证据记录，并支持通过学术 API 联网核验 BibTeX 元数据。 | `X` | Codex / Claude Code | MIT |
 
 ## 文风与表达支持——辅助工具，而非科研证据系统
 
@@ -141,7 +141,7 @@
 | [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) | 改善简体中文模板化措辞和句子流畅度。 | `X`, `H/L` | 中文写作 Agent 宿主 | MIT |
 | [De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) | 去 AI 化编辑和基于风格参考的写作辅助。 | `X`, `H/L` | Agent skill 宿主（见上游） | Not detected† |
 | [writing-agent](https://github.com/dongbeixiaohuo/writing-agent) | 包含起草、读者测试、审查和格式化的中文写作流程。 | `X`, `H/L` | Claude Code | MIT |
-| [sciwrite](https://github.com/labarba/sciwrite/blob/main/SKILL.md) | 科学表达的清晰度、文风和一致性审计；不核验外部引文。 | `X`, `H/L` | Claude / ChatGPT / Gemini / 通用提示词宿主 | CC BY 4.0 |
+| [sciwrite](https://github.com/labarba/sciwrite/blob/main/skills/sciwrite/SKILL.md) | 检查科研论文的表达清晰度、术语、结构及正文与表格的一致性。 | `X`, `H/L` | Claude / ChatGPT / Gemini / Codex 等编码 Agent | Mixed terms†（技能 CC BY 4.0，工具代码 BSD-3-Clause） |
 
 ## 交付与科研格式——辅助工具
 
@@ -159,7 +159,7 @@
 | [medical-research-skills](https://github.com/aipoch/medical-research-skills) | 医学研究工作流的领域集合。 | `LS/M` | Agent skill 宿主（见上游） | MIT |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 含文献综述能力的通用研究 Agent 框架。 | `X`, `CS/AI` | DeerFlow 框架 / Web 技术栈 | MIT |
 | [academic-research-skills](https://github.com/franklee16/academic-research-skills) | 面向经济、金融和社科的写作、分析、可视化与审查 skills。 | `SS/E`, `X` | Claude Code | Per-skill†；根目录未检测到许可证 |
-| [OpenAI Skills](https://github.com/openai/skills) | 官方 Codex skill 目录及可复用 Agent 能力示例。 | `X` | Codex | Not detected† |
+| [OpenAI Plugins](https://github.com/openai/plugins) | 官方 Codex 插件示例，包含集成 Skills 和 MCP 的插件。 | `X` | Codex | Not detected† |
 | [FAROS](https://github.com/OpenNSWM-Lab/FAROS) | 全栈 LLM AutoResearch runtime，不是可移植的 `SKILL.md` 包；代码执行与凭据需要审查。 | `CS/AI`, `X` | Python / Node / Docker / LaTeX / 模型提供方 | Not detected† |
 | [AcademicForge](https://github.com/HughYau/AcademicForge) | 多包目录与安装器；上游 packs 各自保留其条款。 | `X` | Codex / Claude / OpenCode | Mixed terms†（核心 MIT；上游 packs 保留各自许可证） |
 | [research-hub](https://github.com/WenyuChiou/research-hub) | 含 12 个 skills 的持久文献工作区/runtime，并连接 Zotero、Obsidian 和 NotebookLM；可能写入外部数据或使用 OAuth。 | `X` | Codex / Claude / Cursor / Gemini + MCP/REST | MIT |
