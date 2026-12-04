@@ -101,6 +101,7 @@
 | [codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) | 面向编码 Agent 的论文阅读、写作和科研编程。 | `CS/AI`, `EP` | Codex / Claude | MIT |
 | [nature-skills](https://github.com/Yuan1z0825/nature-skills) | Nature 风格科学表达与研究图制作指导。 | `LS/M`, `C/M`, `EP` | Agent skill 宿主（见上游） | Apache-2.0 |
 | [writing-skills](https://github.com/msimchowitz/writing-skills) | 为清晰、严谨文本提供结构化起草与修改支持。 | `X`, `H/L` | 兼容 SKILL.md 的宿主 | MIT |
+| [HumanPen skill](https://github.com/humanpen/humanpen-skill) | 通过积分计费服务改写、翻译、精简文档并转换引文格式。 | `X` | Claude Code / Codex / 兼容 skill 的宿主 | Apache-2.0 |
 | [Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills/blob/main/skills/core/paper-workflow/SKILL.md) | Nature/期刊优先的起草、论断—图表对齐、审计、投稿与回复。 | `X` | Codex / Claude | Mixed terms†（自身 MIT；引入内容 Apache-2.0） |
 | [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills/blob/main/academic-writing-skills/paper-audit/SKILL.md) | 论文/学位论文审计，覆盖 LaTeX、Typst 和参考文献。 | `X` | Codex / Claude | Academic-use-only, non-commercial† |
 | [academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills/blob/main/skills/academic-writing-skills/SKILL.md) | 证据驱动的定位、大纲、起草、修改和核验。 | `X` | Codex / Claude / OpenCode / Hermes | MIT |
