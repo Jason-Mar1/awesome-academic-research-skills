@@ -74,6 +74,7 @@ Pick a workflow stage first, then use the discipline legend and host column to n
 | [slr-prisma](https://github.com/keemanxp/slr-prisma) | PRISMA 2020 systematic-review workflow and documents; it does not perform meta-analysis. | `X` | Claude-first; manual portability | MIT; PRISMA assets CC BY 4.0 |
 | [paper-reading-skill](https://github.com/s-cyancat/paper-reading-skill) | Finds and triages papers, extracts PDF figures, and produces reading notes for Obsidian. | `X`, `CS/AI` | Codex / Claude Code / Cursor / Gemini CLI | MIT |
 | [codex-research](https://github.com/LIU-31415/codex-research) | Screens literature, records how much of each source was inspected, and traces manuscript claims to evidence in the source papers. | `X`, `CS/AI` | Codex | MIT |
+| [Firecrawl skills](https://github.com/firecrawl/skills) | Agent skills for live web search, scrape, and crawl, plus a research-paper index and structured research data from Firecrawl Alexandria. | `X` | Claude Code / Codex / Cursor | ISC |
 
 ## Research design, experiments, and scientific computing
 
