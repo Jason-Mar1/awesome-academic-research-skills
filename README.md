@@ -149,6 +149,7 @@ These tools can improve a draft's clarity or voice, but they do **not** validate
 | --- | --- | --- | --- | --- |
 | [Anthropic document skills (PDF / PPTX / XLSX)](https://github.com/anthropics/skills/tree/main/skills/pdf) | Creates, reads, and quality-checks common research delivery formats; follow each skill's terms. | `X` | Claude Code / Claude API | Mixed terms† |
 | [project20XXy](https://github.com/quarcs-lab/project20XXy) | Reproducible empirical template for Quarto, Python, R, and Stata; supports PDF, HTML, DOCX, LaTeX, and Overleaf. | `SS/E`, `X` | Claude Code-first | MIT |
+| [repo-to-notebooks](https://github.com/ToadPresident/repo-to-notebooks) | Turns a repository into a self-contained, verified, cross-platform Jupyter notebook suite (overview + module volumes) with bilingual zh/en pairs and Colab readiness; ships an anonymized worked example. | `X`, `CS/AI` | OpenCode / Claude Code / SKILL.md-compatible hosts; manual checklist | MIT |
 
 ## Frameworks, registries, and domain catalogs — supporting/tool layer
 
