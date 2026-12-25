@@ -105,6 +105,7 @@ Pick a workflow stage first, then use the discipline legend and host column to n
 | [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills/blob/main/academic-writing-skills/paper-audit/SKILL.md) | Paper/thesis audit for LaTeX, Typst, and references. | `X` | Codex / Claude | Academic-use-only, non-commercial† |
 | [academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills/blob/main/skills/academic-writing-skills/SKILL.md) | Evidence-driven framing, outline, drafting, revision, and verification. | `X` | Codex / Claude / OpenCode / Hermes | MIT |
 | [manuscript-writing](https://github.com/YSLAB-ai/manuscript-writing/blob/main/SKILL.md) | Lightweight manuscript revision/review with evidence boundaries; no explicit test/evaluation signal. | `X` | Codex / Claude / OpenClaw / general hosts | MIT |
+| [journal-atlas](https://github.com/Zaious/journal-atlas) | Venue selection: screens a knowledge base of 900+ journals and conferences against a paper, shows how much of each score has data behind it, and covers comparison and options after a rejection. | `X`, `SS/E`, `H/L` | Claude Code / claude.ai; ChatGPT as uploaded files (no scoring script) | Mixed terms† (code MIT; entries CC BY-SA 4.0) |
 
 ## Figures and visualization
 
