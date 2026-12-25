@@ -105,6 +105,7 @@
 | [academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills/blob/main/academic-writing-skills/paper-audit/SKILL.md) | 论文/学位论文审计，覆盖 LaTeX、Typst 和参考文献。 | `X` | Codex / Claude | Academic-use-only, non-commercial† |
 | [academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills/blob/main/skills/academic-writing-skills/SKILL.md) | 证据驱动的定位、大纲、起草、修改和核验。 | `X` | Codex / Claude / OpenCode / Hermes | MIT |
 | [manuscript-writing](https://github.com/YSLAB-ai/manuscript-writing/blob/main/SKILL.md) | 带证据边界的轻量稿件修改/评审；未见明确测试/评测信号。 | `X` | Codex / Claude / OpenClaw / 通用宿主 | MIT |
+| [journal-atlas](https://github.com/Zaious/journal-atlas) | 选刊：用收录 900 多个期刊与会议的知识库筛选适合论文的投稿去处，标出每个评分有多少数据支撑，并支持期刊比较与退稿后的改投。 | `X`, `SS/E`, `H/L` | Claude Code / claude.ai；ChatGPT 以上传文件方式使用（不运行评分脚本） | Mixed terms†（代码 MIT；条目 CC BY-SA 4.0） |
 
 ## 图表与可视化
 
