@@ -149,6 +149,7 @@
 | --- | --- | --- | --- | --- |
 | [Anthropic 文档 Skills（PDF / PPTX / XLSX）](https://github.com/anthropics/skills/tree/main/skills/pdf) | 生成、读取和质检常见科研交付格式；请遵循各 skill 的条款。 | `X` | Claude Code / Claude API | Mixed terms† |
 | [project20XXy](https://github.com/quarcs-lab/project20XXy) | 用于 Quarto、Python、R 与 Stata 的可复现实证模板，支持 PDF、HTML、DOCX、LaTeX 与 Overleaf。 | `SS/E`, `X` | Claude Code 优先 | MIT |
+| [omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) | MIT 许可的本地 stdio MCP 启动器（文档记录 44+ / 最新桌面端运行时 56 个工具），用于创建、读取、编辑、渲染、提取及翻译 PDF、DOCX、PPTX、XLSX 和 `.udoc` 文件并联动 Zotero；依赖免费 OmniDoc 桌面端（闭源）。 | `X` | Claude / Codex / Cursor / stdio MCP 宿主 | MIT（启动器）† |
 
 ## 框架、目录与领域集合——辅助 / 工具层
 
